@@ -1,20 +1,20 @@
 {
-  "name": "laima",
-  "package": "laima",
-  "version": "1.0.0",
-  "title": "مكتبة laima — مكتبة laima للغة APL للغة APL",
-  "description": "مكتبة laima للغة APL. كلمات عربية للغة APL تلف حزمة laima.",
-  "entry": "laima_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "laima"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "laima"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-laima"
+ "name": "laima",
+ "package": "laima",
+ "version": "1.0.0",
+ "title": "مكتبة laima للغة APL",
+ "description": "مكتبة laima للغة APL. كلمات عربية للغة APL تلف حزمة laima.",
+ "entry": "laima_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "laima"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "laima"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-laima"
 }
